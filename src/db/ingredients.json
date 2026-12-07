@@ -1,0 +1,2786 @@
+[
+ {
+  "name": "onion",
+  "label": "Pyaaz",
+  "devanagari": "प्याज़",
+  "emoji": "🧅",
+  "category": "vegetables",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "counter",
+  "shelfDays": 21,
+  "aliases": [
+   "pyaaz",
+   "bade pyaaz",
+   "pyaj",
+   "pyaz",
+   "kanda"
+  ]
+ },
+ {
+  "name": "tomato",
+  "label": "Tamatar",
+  "devanagari": "टमाटर",
+  "emoji": "🍅",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "fridge",
+  "shelfDays": 5,
+  "aliases": [
+   "tamatar",
+   "bade tamatar"
+  ]
+ },
+ {
+  "name": "potato",
+  "label": "Aloo",
+  "devanagari": "आलू",
+  "emoji": "🥔",
+  "category": "vegetables",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "counter",
+  "shelfDays": 21,
+  "aliases": [
+   "aloo",
+   "chhote aloo",
+   "alu"
+  ]
+ },
+ {
+  "name": "garlic",
+  "label": "Lehsun",
+  "devanagari": "लहसुन",
+  "emoji": "🧄",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "counter",
+  "shelfDays": 30,
+  "aliases": [
+   "lehsun",
+   "lahsun"
+  ]
+ },
+ {
+  "name": "ginger",
+  "label": "Adrak",
+  "devanagari": "अदरक",
+  "emoji": "🫚",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "fridge",
+  "shelfDays": 21,
+  "aliases": [
+   "adrak"
+  ]
+ },
+ {
+  "name": "green chilli",
+  "label": "Hari Mirch",
+  "devanagari": "हरी मिर्च",
+  "emoji": "🌶️",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "fridge",
+  "shelfDays": 7,
+  "aliases": [
+   "hari mirch",
+   "hari mirch paste",
+   "mirchi"
+  ]
+ },
+ {
+  "name": "coriander",
+  "label": "Dhaniya",
+  "devanagari": "धनिया",
+  "emoji": "🌿",
+  "category": "vegetables",
+  "unit": "bunch",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 3,
+  "aliases": [
+   "dhaniya",
+   "hara dhaniya"
+  ]
+ },
+ {
+  "name": "mint",
+  "label": "Pudina",
+  "devanagari": "पुदीना",
+  "emoji": "🌿",
+  "category": "vegetables",
+  "unit": "bunch",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 3,
+  "aliases": [
+   "pudina"
+  ]
+ },
+ {
+  "name": "spinach",
+  "label": "Palak",
+  "devanagari": "पालक",
+  "emoji": "🥬",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "fridge",
+  "shelfDays": 2,
+  "aliases": [
+   "palak"
+  ]
+ },
+ {
+  "name": "fenugreek leaves",
+  "label": "Methi",
+  "devanagari": "मेथी",
+  "emoji": "🥬",
+  "category": "vegetables",
+  "unit": "bunch",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 2,
+  "aliases": [
+   "methi"
+  ]
+ },
+ {
+  "name": "bathua",
+  "label": "Bathua",
+  "devanagari": "बथुआ",
+  "emoji": "🥬",
+  "category": "vegetables",
+  "unit": "bunch",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 2,
+  "aliases": []
+ },
+ {
+  "name": "mustard greens",
+  "label": "Sarson Saag",
+  "devanagari": "सरसों का साग",
+  "emoji": "🥬",
+  "category": "vegetables",
+  "unit": "bunch",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 3,
+  "aliases": [
+   "sarson ke patte",
+   "sarson",
+   "sarson saag"
+  ]
+ },
+ {
+  "name": "colocasia leaves",
+  "label": "Arbi ke Patte",
+  "devanagari": "अरबी के पत्ते",
+  "emoji": "🥬",
+  "category": "vegetables",
+  "unit": "bunch",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 2,
+  "aliases": [
+   "arbi ke patte"
+  ]
+ },
+ {
+  "name": "carrot",
+  "label": "Gajar",
+  "devanagari": "गाजर",
+  "emoji": "🥕",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "crisper",
+  "shelfDays": 14,
+  "aliases": [
+   "gajar"
+  ]
+ },
+ {
+  "name": "green peas",
+  "label": "Matar",
+  "devanagari": "मटर",
+  "emoji": "🫛",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "fridge",
+  "shelfDays": 4,
+  "aliases": [
+   "matar"
+  ]
+ },
+ {
+  "name": "french beans",
+  "label": "Beans",
+  "devanagari": "बीन्स",
+  "emoji": "🫛",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "crisper",
+  "shelfDays": 5,
+  "aliases": [
+   "beans"
+  ]
+ },
+ {
+  "name": "cauliflower",
+  "label": "Gobhi",
+  "devanagari": "गोभी",
+  "emoji": "🥦",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 1,
+  "storage": "crisper",
+  "shelfDays": 5,
+  "aliases": [
+   "gobhi",
+   "phool gobhi",
+   "gobi"
+  ]
+ },
+ {
+  "name": "cabbage",
+  "label": "Patta Gobhi",
+  "devanagari": "पत्ता गोभी",
+  "emoji": "🥬",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 1,
+  "storage": "crisper",
+  "shelfDays": 10,
+  "aliases": [
+   "patta gobhi",
+   "band gobhi"
+  ]
+ },
+ {
+  "name": "capsicum",
+  "label": "Shimla Mirch",
+  "devanagari": "शिमला मिर्च",
+  "emoji": "🫑",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 2,
+  "storage": "crisper",
+  "shelfDays": 7,
+  "aliases": [
+   "shimla mirch"
+  ]
+ },
+ {
+  "name": "brinjal",
+  "label": "Baingan",
+  "devanagari": "बैंगन",
+  "emoji": "🍆",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "crisper",
+  "shelfDays": 5,
+  "aliases": [
+   "baingan",
+   "bada baingan"
+  ]
+ },
+ {
+  "name": "okra",
+  "label": "Bhindi",
+  "devanagari": "भिंडी",
+  "emoji": "🫛",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "crisper",
+  "shelfDays": 4,
+  "aliases": [
+   "bhindi",
+   "lady finger"
+  ]
+ },
+ {
+  "name": "bottle gourd",
+  "label": "Lauki",
+  "devanagari": "लौकी",
+  "emoji": "🥒",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 1,
+  "storage": "crisper",
+  "shelfDays": 7,
+  "aliases": [
+   "lauki",
+   "ghiya"
+  ]
+ },
+ {
+  "name": "tinda",
+  "label": "Tinda",
+  "devanagari": "टिंडा",
+  "emoji": "🥒",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "crisper",
+  "shelfDays": 5,
+  "aliases": [
+   "tinde"
+  ]
+ },
+ {
+  "name": "bitter gourd",
+  "label": "Karela",
+  "devanagari": "करेला",
+  "emoji": "🥒",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "crisper",
+  "shelfDays": 5,
+  "aliases": [
+   "karela"
+  ]
+ },
+ {
+  "name": "pumpkin",
+  "label": "Kaddu",
+  "devanagari": "कद्दू",
+  "emoji": "🎃",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "counter",
+  "shelfDays": 14,
+  "aliases": [
+   "kaddu",
+   "sitaphal"
+  ]
+ },
+ {
+  "name": "ash gourd",
+  "label": "Safed Kaddu",
+  "devanagari": "सफ़ेद कद्दू",
+  "emoji": "🎃",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "counter",
+  "shelfDays": 14,
+  "aliases": [
+   "safed kaddu",
+   "petha"
+  ]
+ },
+ {
+  "name": "pointed gourd",
+  "label": "Parwal",
+  "devanagari": "परवल",
+  "emoji": "🥒",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "crisper",
+  "shelfDays": 5,
+  "aliases": [
+   "parwal"
+  ]
+ },
+ {
+  "name": "radish",
+  "label": "Mooli",
+  "devanagari": "मूली",
+  "emoji": "🥕",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 2,
+  "storage": "crisper",
+  "shelfDays": 7,
+  "aliases": [
+   "mooli"
+  ]
+ },
+ {
+  "name": "beetroot",
+  "label": "Chukandar",
+  "devanagari": "चुकंदर",
+  "emoji": "🫜",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 2,
+  "storage": "crisper",
+  "shelfDays": 14,
+  "aliases": [
+   "chukandar"
+  ]
+ },
+ {
+  "name": "sweet potato",
+  "label": "Shakarkandi",
+  "devanagari": "शकरकंद",
+  "emoji": "🍠",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "counter",
+  "shelfDays": 14,
+  "aliases": [
+   "shakarkandi"
+  ]
+ },
+ {
+  "name": "raw jackfruit",
+  "label": "Kaccha Kathal",
+  "devanagari": "कच्चा कटहल",
+  "emoji": "🥭",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "fridge",
+  "shelfDays": 4,
+  "aliases": [
+   "kaccha kathal",
+   "kathal"
+  ]
+ },
+ {
+  "name": "raw banana",
+  "label": "Kaccha Kela",
+  "devanagari": "कच्चा केला",
+  "emoji": "🍌",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 2,
+  "storage": "counter",
+  "shelfDays": 4,
+  "aliases": [
+   "kaccha kela",
+   "kacche kele"
+  ]
+ },
+ {
+  "name": "raw mango",
+  "label": "Kaccha Aam",
+  "devanagari": "कच्चा आम",
+  "emoji": "🥭",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 2,
+  "storage": "counter",
+  "shelfDays": 5,
+  "aliases": [
+   "kacche aam",
+   "kaccha aam",
+   "kairi"
+  ]
+ },
+ {
+  "name": "drumstick",
+  "label": "Sahjan",
+  "devanagari": "सहजन",
+  "emoji": "🥢",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 4,
+  "storage": "fridge",
+  "shelfDays": 5,
+  "aliases": [
+   "sahjan"
+  ]
+ },
+ {
+  "name": "papdi",
+  "label": "Surti Papdi",
+  "devanagari": "सुरती पापड़ी",
+  "emoji": "🫛",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "fridge",
+  "shelfDays": 4,
+  "aliases": [
+   "surti papdi"
+  ]
+ },
+ {
+  "name": "ker sangri",
+  "label": "Ker Sangri",
+  "devanagari": "केर सांगरी",
+  "emoji": "🌿",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "dried kachri",
+  "label": "Sukhi Kachri",
+  "devanagari": "सूखी कचरी",
+  "emoji": "🌿",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "sukhi kachri"
+  ]
+ },
+ {
+  "name": "mushroom",
+  "label": "Mushroom",
+  "devanagari": "मशरूम",
+  "emoji": "🍄",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 3,
+  "aliases": []
+ },
+ {
+  "name": "broccoli",
+  "label": "Broccoli",
+  "devanagari": "ब्रोकली",
+  "emoji": "🥦",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 1,
+  "storage": "crisper",
+  "shelfDays": 5,
+  "aliases": []
+ },
+ {
+  "name": "lettuce",
+  "label": "Lettuce",
+  "devanagari": "लेट्यूस",
+  "emoji": "🥬",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 1,
+  "storage": "crisper",
+  "shelfDays": 5,
+  "aliases": []
+ },
+ {
+  "name": "cucumber",
+  "label": "Kheera",
+  "devanagari": "खीरा",
+  "emoji": "🥒",
+  "category": "vegetables",
+  "unit": "pcs",
+  "quantity": 3,
+  "storage": "crisper",
+  "shelfDays": 7,
+  "aliases": [
+   "kheera"
+  ]
+ },
+ {
+  "name": "spring onion",
+  "label": "Hari Pyaaz",
+  "devanagari": "हरा प्याज़",
+  "emoji": "🧅",
+  "category": "vegetables",
+  "unit": "bunch",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 4,
+  "aliases": [
+   "hara pyaaz"
+  ]
+ },
+ {
+  "name": "sweet corn",
+  "label": "Sweet Corn",
+  "devanagari": "स्वीट कॉर्न",
+  "emoji": "🌽",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "fridge",
+  "shelfDays": 3,
+  "aliases": [
+   "bhutta",
+   "corn"
+  ]
+ },
+ {
+  "name": "baby corn",
+  "label": "Baby Corn",
+  "devanagari": "बेबी कॉर्न",
+  "emoji": "🌽",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 4,
+  "aliases": []
+ },
+ {
+  "name": "lemon",
+  "label": "Nimbu",
+  "devanagari": "नींबू",
+  "emoji": "🍋",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 4,
+  "storage": "fridge",
+  "shelfDays": 14,
+  "aliases": [
+   "nimbu",
+   "nimbu ka ras",
+   "nimboo",
+   "lime"
+  ]
+ },
+ {
+  "name": "banana",
+  "label": "Kela",
+  "devanagari": "केला",
+  "emoji": "🍌",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 6,
+  "storage": "counter",
+  "shelfDays": 4,
+  "aliases": [
+   "kela",
+   "kele",
+   "paka kela"
+  ]
+ },
+ {
+  "name": "mango",
+  "label": "Aam",
+  "devanagari": "आम",
+  "emoji": "🥭",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 3,
+  "storage": "counter",
+  "shelfDays": 4,
+  "aliases": [
+   "paka aam",
+   "aam"
+  ]
+ },
+ {
+  "name": "pomegranate",
+  "label": "Anar",
+  "devanagari": "अनार",
+  "emoji": "🍎",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 2,
+  "storage": "fridge",
+  "shelfDays": 14,
+  "aliases": [
+   "anar"
+  ]
+ },
+ {
+  "name": "grapes",
+  "label": "Angoor",
+  "devanagari": "अंगूर",
+  "emoji": "🍇",
+  "category": "fruits",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "fridge",
+  "shelfDays": 5,
+  "aliases": [
+   "angoor"
+  ]
+ },
+ {
+  "name": "apple",
+  "label": "Seb",
+  "devanagari": "सेब",
+  "emoji": "🍎",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 4,
+  "storage": "fridge",
+  "shelfDays": 21,
+  "aliases": [
+   "seb"
+  ]
+ },
+ {
+  "name": "orange",
+  "label": "Santra",
+  "devanagari": "संतरा",
+  "emoji": "🍊",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 4,
+  "storage": "counter",
+  "shelfDays": 10,
+  "aliases": [
+   "santre",
+   "santra"
+  ]
+ },
+ {
+  "name": "papaya",
+  "label": "Papita",
+  "devanagari": "पपीता",
+  "emoji": "🍈",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 1,
+  "storage": "counter",
+  "shelfDays": 4,
+  "aliases": [
+   "papita"
+  ]
+ },
+ {
+  "name": "strawberry",
+  "label": "Strawberry",
+  "devanagari": "स्ट्रॉबेरी",
+  "emoji": "🍓",
+  "category": "fruits",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 3,
+  "aliases": []
+ },
+ {
+  "name": "watermelon",
+  "label": "Tarbooj",
+  "devanagari": "तरबूज़",
+  "emoji": "🍉",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 1,
+  "storage": "counter",
+  "shelfDays": 7,
+  "aliases": [
+   "tarbooj"
+  ]
+ },
+ {
+  "name": "avocado",
+  "label": "Avocado",
+  "devanagari": "एवोकाडो",
+  "emoji": "🥑",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 2,
+  "storage": "counter",
+  "shelfDays": 4,
+  "aliases": []
+ },
+ {
+  "name": "coconut",
+  "label": "Nariyal",
+  "devanagari": "नारियल",
+  "emoji": "🥥",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 1,
+  "storage": "counter",
+  "shelfDays": 14,
+  "aliases": [
+   "nariyal",
+   "grated nariyal",
+   "nariyal ke tukde"
+  ]
+ },
+ {
+  "name": "tender coconut",
+  "label": "Kaccha Nariyal",
+  "devanagari": "कच्चा नारियल",
+  "emoji": "🥥",
+  "category": "fruits",
+  "unit": "pcs",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 3,
+  "aliases": [
+   "tender coconut malai",
+   "nariyal paani"
+  ]
+ },
+ {
+  "name": "dates",
+  "label": "Khajoor",
+  "devanagari": "खजूर",
+  "emoji": "🌴",
+  "category": "fruits",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "pantry",
+  "shelfDays": 90,
+  "aliases": [
+   "khajoor"
+  ]
+ },
+ {
+  "name": "milk",
+  "label": "Doodh",
+  "devanagari": "दूध",
+  "emoji": "🥛",
+  "category": "dairy",
+  "unit": "L",
+  "quantity": 1,
+  "storage": "door",
+  "shelfDays": 2,
+  "aliases": [
+   "doodh",
+   "normal doodh",
+   "full cream doodh",
+   "thanda doodh",
+   "dudh"
+  ]
+ },
+ {
+  "name": "curd",
+  "label": "Dahi",
+  "devanagari": "दही",
+  "emoji": "🥣",
+  "category": "dairy",
+  "unit": "g",
+  "quantity": 400,
+  "storage": "fridge",
+  "shelfDays": 3,
+  "aliases": [
+   "dahi",
+   "hung curd"
+  ]
+ },
+ {
+  "name": "paneer",
+  "label": "Paneer",
+  "devanagari": "पनीर",
+  "emoji": "🧀",
+  "category": "dairy",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 2,
+  "aliases": [
+   "chhena"
+  ]
+ },
+ {
+  "name": "butter",
+  "label": "Makkhan",
+  "devanagari": "मक्खन",
+  "emoji": "🧈",
+  "category": "dairy",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "fridge",
+  "shelfDays": 30,
+  "aliases": [
+   "makkhan"
+  ]
+ },
+ {
+  "name": "cream",
+  "label": "Malai",
+  "devanagari": "मलाई",
+  "emoji": "🥛",
+  "category": "dairy",
+  "unit": "ml",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 4,
+  "aliases": [
+   "fresh cream",
+   "malai"
+  ]
+ },
+ {
+  "name": "cheese",
+  "label": "Cheese",
+  "devanagari": "चीज़",
+  "emoji": "🧀",
+  "category": "dairy",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 21,
+  "aliases": [
+   "cheese slice",
+   "cheese slices"
+  ]
+ },
+ {
+  "name": "mozzarella cheese",
+  "label": "Mozzarella",
+  "devanagari": "मोज़रेला",
+  "emoji": "🧀",
+  "category": "dairy",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 14,
+  "aliases": []
+ },
+ {
+  "name": "feta cheese",
+  "label": "Feta Cheese",
+  "devanagari": "फ़ेटा चीज़",
+  "emoji": "🧀",
+  "category": "dairy",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 14,
+  "aliases": []
+ },
+ {
+  "name": "khoya",
+  "label": "Khoya",
+  "devanagari": "खोया",
+  "emoji": "🥛",
+  "category": "dairy",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "fridge",
+  "shelfDays": 4,
+  "aliases": [
+   "mawa"
+  ]
+ },
+ {
+  "name": "condensed milk",
+  "label": "Condensed Milk",
+  "devanagari": "कंडेंस्ड मिल्क",
+  "emoji": "🥫",
+  "category": "dairy",
+  "unit": "g",
+  "quantity": 400,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "ice cream",
+  "label": "Ice Cream",
+  "devanagari": "आइसक्रीम",
+  "emoji": "🍨",
+  "category": "dairy",
+  "unit": "ml",
+  "quantity": 500,
+  "storage": "freezer",
+  "shelfDays": 60,
+  "aliases": [
+   "vanilla ice cream"
+  ]
+ },
+ {
+  "name": "colostrum milk",
+  "label": "Kharvas Doodh",
+  "devanagari": "खरवस दूध",
+  "emoji": "🥛",
+  "category": "dairy",
+  "unit": "ml",
+  "quantity": 500,
+  "storage": "fridge",
+  "shelfDays": 2,
+  "aliases": []
+ },
+ {
+  "name": "almond milk",
+  "label": "Badam Milk",
+  "devanagari": "बादाम दूध",
+  "emoji": "🥛",
+  "category": "other",
+  "unit": "ml",
+  "quantity": 500,
+  "storage": "fridge",
+  "shelfDays": 5,
+  "aliases": [
+   "badam milk"
+  ]
+ },
+ {
+  "name": "coconut milk",
+  "label": "Nariyal ka Doodh",
+  "devanagari": "नारियल का दूध",
+  "emoji": "🥥",
+  "category": "other",
+  "unit": "ml",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "nariyal ka doodh"
+  ]
+ },
+ {
+  "name": "egg",
+  "label": "Ande",
+  "devanagari": "अंडे",
+  "emoji": "🥚",
+  "category": "other",
+  "unit": "pcs",
+  "quantity": 6,
+  "storage": "fridge",
+  "shelfDays": 14,
+  "aliases": [
+   "anda",
+   "ande",
+   "eggs"
+  ]
+ },
+ {
+  "name": "rice",
+  "label": "Chawal",
+  "devanagari": "चावल",
+  "emoji": "🍚",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 5,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "chawal",
+   "basmati chawal"
+  ]
+ },
+ {
+  "name": "cooked rice",
+  "label": "Pake Chawal",
+  "devanagari": "पके चावल",
+  "emoji": "🍚",
+  "category": "other",
+  "unit": "g",
+  "quantity": 300,
+  "storage": "fridge",
+  "shelfDays": 1,
+  "aliases": [
+   "pake chawal",
+   "pake hue chawal",
+   "jeera rice",
+   "bache chawal"
+  ]
+ },
+ {
+  "name": "rice flour",
+  "label": "Chawal ka Aata",
+  "devanagari": "चावल का आटा",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 120,
+  "aliases": [
+   "chawal ka aata"
+  ]
+ },
+ {
+  "name": "wheat flour",
+  "label": "Atta",
+  "devanagari": "आटा",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 5,
+  "storage": "pantry",
+  "shelfDays": 90,
+  "aliases": [
+   "gehun ka aata",
+   "aata"
+  ]
+ },
+ {
+  "name": "maida",
+  "label": "Maida",
+  "devanagari": "मैदा",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 120,
+  "aliases": []
+ },
+ {
+  "name": "semolina",
+  "label": "Suji",
+  "devanagari": "सूजी",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 120,
+  "aliases": [
+   "suji",
+   "sooji",
+   "rava"
+  ]
+ },
+ {
+  "name": "gram flour",
+  "label": "Besan",
+  "devanagari": "बेसन",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 120,
+  "aliases": [
+   "besan"
+  ]
+ },
+ {
+  "name": "ragi flour",
+  "label": "Ragi Aata",
+  "devanagari": "रागी आटा",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 90,
+  "aliases": [
+   "ragi aata"
+  ]
+ },
+ {
+  "name": "bajra flour",
+  "label": "Bajra Aata",
+  "devanagari": "बाजरा आटा",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 60,
+  "aliases": [
+   "bajra aata",
+   "bajra"
+  ]
+ },
+ {
+  "name": "jowar flour",
+  "label": "Jowar Aata",
+  "devanagari": "ज्वार आटा",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 90,
+  "aliases": [
+   "jowar aata"
+  ]
+ },
+ {
+  "name": "maize flour",
+  "label": "Makki ka Aata",
+  "devanagari": "मक्की का आटा",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 60,
+  "aliases": [
+   "makki ka aata"
+  ]
+ },
+ {
+  "name": "sattu",
+  "label": "Sattu",
+  "devanagari": "सत्तू",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 120,
+  "aliases": []
+ },
+ {
+  "name": "poha",
+  "label": "Poha",
+  "devanagari": "पोहा",
+  "emoji": "🍚",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 120,
+  "aliases": []
+ },
+ {
+  "name": "oats",
+  "label": "Oats",
+  "devanagari": "ओट्स",
+  "emoji": "🥣",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "quinoa",
+  "label": "Quinoa",
+  "devanagari": "क्विनोआ",
+  "emoji": "🌾",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "aliases": []
+ },
+ {
+  "name": "sabudana",
+  "label": "Sabudana",
+  "devanagari": "साबूदाना",
+  "emoji": "⚪",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "aliases": []
+ },
+ {
+  "name": "vermicelli",
+  "label": "Seviyan",
+  "devanagari": "सेवइयां",
+  "emoji": "🍜",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "seviyan",
+   "falooda sev"
+  ]
+ },
+ {
+  "name": "noodles",
+  "label": "Noodles",
+  "devanagari": "नूडल्स",
+  "emoji": "🍜",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "crispy noodles"
+  ]
+ },
+ {
+  "name": "pasta",
+  "label": "Pasta",
+  "devanagari": "पास्ता",
+  "emoji": "🍝",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "aliases": [
+   "macaroni"
+  ]
+ },
+ {
+  "name": "lasagna sheets",
+  "label": "Lasagna Sheets",
+  "devanagari": "लज़ानिया शीट्स",
+  "emoji": "🍝",
+  "category": "grains",
+  "unit": "packet",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "aliases": []
+ },
+ {
+  "name": "bread",
+  "label": "Bread",
+  "devanagari": "ब्रेड",
+  "emoji": "🍞",
+  "category": "grains",
+  "unit": "packet",
+  "quantity": 1,
+  "storage": "counter",
+  "shelfDays": 4,
+  "aliases": [
+   "bread slices"
+  ]
+ },
+ {
+  "name": "pav",
+  "label": "Pav",
+  "devanagari": "पाव",
+  "emoji": "🍞",
+  "category": "grains",
+  "unit": "packet",
+  "quantity": 1,
+  "storage": "counter",
+  "shelfDays": 3,
+  "aliases": []
+ },
+ {
+  "name": "burger buns",
+  "label": "Burger Buns",
+  "devanagari": "बर्गर बन",
+  "emoji": "🍔",
+  "category": "grains",
+  "unit": "packet",
+  "quantity": 1,
+  "storage": "counter",
+  "shelfDays": 3,
+  "aliases": []
+ },
+ {
+  "name": "pizza base",
+  "label": "Pizza Base",
+  "devanagari": "पिज़्ज़ा बेस",
+  "emoji": "🍕",
+  "category": "grains",
+  "unit": "packet",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 5,
+  "aliases": []
+ },
+ {
+  "name": "tortilla",
+  "label": "Tortilla",
+  "devanagari": "टॉर्टिला",
+  "emoji": "🌮",
+  "category": "grains",
+  "unit": "packet",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 14,
+  "aliases": [
+   "taco shells"
+  ]
+ },
+ {
+  "name": "spring roll sheets",
+  "label": "Spring Roll Sheets",
+  "devanagari": "स्प्रिंग रोल शीट्स",
+  "emoji": "🥟",
+  "category": "grains",
+  "unit": "packet",
+  "quantity": 1,
+  "storage": "freezer",
+  "shelfDays": 60,
+  "aliases": []
+ },
+ {
+  "name": "bread crumbs",
+  "label": "Bread Crumbs",
+  "devanagari": "ब्रेड क्रम्ब्स",
+  "emoji": "🍞",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 90,
+  "aliases": []
+ },
+ {
+  "name": "idli dosa batter",
+  "label": "Idli Dosa Batter",
+  "devanagari": "इडली डोसा बैटर",
+  "emoji": "🥣",
+  "category": "other",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 4,
+  "aliases": [
+   "dosa batter",
+   "idli batter"
+  ]
+ },
+ {
+  "name": "makhana",
+  "label": "Makhana",
+  "devanagari": "मखाना",
+  "emoji": "⚪",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "toor dal",
+  "label": "Toor Dal",
+  "devanagari": "तूर दाल",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "arhar dal",
+   "dal"
+  ]
+ },
+ {
+  "name": "moong dal",
+  "label": "Moong Dal",
+  "devanagari": "मूंग दाल",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "dhuli moong dal"
+  ]
+ },
+ {
+  "name": "whole moong",
+  "label": "Sabut Moong",
+  "devanagari": "साबुत मूंग",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "sabut moong"
+  ]
+ },
+ {
+  "name": "masoor dal",
+  "label": "Masoor Dal",
+  "devanagari": "मसूर दाल",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "chana dal",
+  "label": "Chana Dal",
+  "devanagari": "चना दाल",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "urad dal",
+  "label": "Urad Dal",
+  "devanagari": "उड़द दाल",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "chickpeas",
+  "label": "Kabuli Chana",
+  "devanagari": "काबुली चना",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "kabuli chana",
+   "safed chana",
+   "chhole"
+  ]
+ },
+ {
+  "name": "black chana",
+  "label": "Kala Chana",
+  "devanagari": "काला चना",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "kala chana",
+   "kale chane"
+  ]
+ },
+ {
+  "name": "white peas",
+  "label": "Safed Matar",
+  "devanagari": "सफ़ेद मटर",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "safed matar"
+  ]
+ },
+ {
+  "name": "rajma",
+  "label": "Rajma",
+  "devanagari": "राजमा",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "kidney beans"
+  ]
+ },
+ {
+  "name": "lobia",
+  "label": "Lobia",
+  "devanagari": "लोबिया",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "sprouts",
+  "label": "Sprouts",
+  "devanagari": "अंकुरित दाल",
+  "emoji": "🌱",
+  "category": "vegetables",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "fridge",
+  "shelfDays": 3,
+  "aliases": [
+   "moong sprouts",
+   "matki sprouts"
+  ]
+ },
+ {
+  "name": "soya chunks",
+  "label": "Soya Chunks",
+  "devanagari": "सोया चंक्स",
+  "emoji": "🫘",
+  "category": "grains",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "soya chaap",
+  "label": "Soya Chaap",
+  "devanagari": "सोया चाप",
+  "emoji": "🍢",
+  "category": "other",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "fridge",
+  "shelfDays": 3,
+  "aliases": []
+ },
+ {
+  "name": "almonds",
+  "label": "Badam",
+  "devanagari": "बादाम",
+  "emoji": "🌰",
+  "category": "other",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "badam"
+  ]
+ },
+ {
+  "name": "cashews",
+  "label": "Kaju",
+  "devanagari": "काजू",
+  "emoji": "🌰",
+  "category": "other",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "kaju"
+  ]
+ },
+ {
+  "name": "pistachios",
+  "label": "Pista",
+  "devanagari": "पिस्ता",
+  "emoji": "🌰",
+  "category": "other",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "pista"
+  ]
+ },
+ {
+  "name": "raisins",
+  "label": "Kishmish",
+  "devanagari": "किशमिश",
+  "emoji": "🍇",
+  "category": "other",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "kishmish"
+  ]
+ },
+ {
+  "name": "dried figs",
+  "label": "Anjeer",
+  "devanagari": "अंजीर",
+  "emoji": "🌰",
+  "category": "other",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "sukhe anjeer",
+   "anjeer"
+  ]
+ },
+ {
+  "name": "peanuts",
+  "label": "Moongfali",
+  "devanagari": "मूंगफली",
+  "emoji": "🥜",
+  "category": "other",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "pantry",
+  "shelfDays": 120,
+  "aliases": [
+   "moongfali",
+   "moongfali powder"
+  ]
+ },
+ {
+  "name": "sesame seeds",
+  "label": "Til",
+  "devanagari": "तिल",
+  "emoji": "⚪",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "til",
+   "safed til"
+  ]
+ },
+ {
+  "name": "poppy seeds",
+  "label": "Khus Khus",
+  "devanagari": "खसखस",
+  "emoji": "⚪",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "khus khus",
+   "posto",
+   "posto paste"
+  ]
+ },
+ {
+  "name": "melon seeds",
+  "label": "Magaz",
+  "devanagari": "मगज़",
+  "emoji": "⚪",
+  "category": "other",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "chia seeds",
+  "label": "Chia Seeds",
+  "devanagari": "चिया सीड्स",
+  "emoji": "⚪",
+  "category": "other",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "aliases": []
+ },
+ {
+  "name": "sabja seeds",
+  "label": "Sabja",
+  "devanagari": "सब्जा",
+  "emoji": "⚪",
+  "category": "other",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "aliases": []
+ },
+ {
+  "name": "desiccated coconut",
+  "label": "Nariyal Powder",
+  "devanagari": "नारियल पाउडर",
+  "emoji": "🥥",
+  "category": "other",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 120,
+  "aliases": [
+   "nariyal powder"
+  ]
+ },
+ {
+  "name": "tamarind",
+  "label": "Imli",
+  "devanagari": "इमली",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "imli",
+   "imli pulp"
+  ]
+ },
+ {
+  "name": "jaggery",
+  "label": "Gud",
+  "devanagari": "गुड़",
+  "emoji": "🟫",
+  "category": "other",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "gud"
+  ]
+ },
+ {
+  "name": "honey",
+  "label": "Shahad",
+  "devanagari": "शहद",
+  "emoji": "🍯",
+  "category": "other",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "aliases": [
+   "shahad"
+  ]
+ },
+ {
+  "name": "tea leaves",
+  "label": "Chai Patti",
+  "devanagari": "चाय पत्ती",
+  "emoji": "🍵",
+  "category": "other",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "chai patti"
+  ]
+ },
+ {
+  "name": "chocolate",
+  "label": "Chocolate",
+  "devanagari": "चॉकलेट",
+  "emoji": "🍫",
+  "category": "other",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": [
+   "dark chocolate",
+   "chocolate chips"
+  ]
+ },
+ {
+  "name": "cocoa powder",
+  "label": "Cocoa Powder",
+  "devanagari": "कोको पाउडर",
+  "emoji": "🍫",
+  "category": "other",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "aliases": []
+ },
+ {
+  "name": "custard powder",
+  "label": "Custard Powder",
+  "devanagari": "कस्टर्ड पाउडर",
+  "emoji": "🍮",
+  "category": "other",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "aliases": []
+ },
+ {
+  "name": "peanut butter",
+  "label": "Peanut Butter",
+  "devanagari": "पीनट बटर",
+  "emoji": "🥜",
+  "category": "other",
+  "unit": "g",
+  "quantity": 350,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "mayonnaise",
+  "label": "Mayonnaise",
+  "devanagari": "मेयोनेज़",
+  "emoji": "🫙",
+  "category": "other",
+  "unit": "g",
+  "quantity": 250,
+  "storage": "fridge",
+  "shelfDays": 60,
+  "aliases": []
+ },
+ {
+  "name": "pizza sauce",
+  "label": "Pizza Sauce",
+  "devanagari": "पिज़्ज़ा सॉस",
+  "emoji": "🫙",
+  "category": "other",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 30,
+  "aliases": [
+   "pasta sauce"
+  ]
+ },
+ {
+  "name": "salsa",
+  "label": "Salsa",
+  "devanagari": "साल्सा",
+  "emoji": "🫙",
+  "category": "other",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 14,
+  "aliases": []
+ },
+ {
+  "name": "tahini",
+  "label": "Tahini",
+  "devanagari": "ताहिनी",
+  "emoji": "🫙",
+  "category": "other",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "olives",
+  "label": "Olives",
+  "devanagari": "ऑलिव्स",
+  "emoji": "🫒",
+  "category": "other",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "aliases": []
+ },
+ {
+  "name": "rose syrup",
+  "label": "Rose Syrup",
+  "devanagari": "रोज़ सिरप",
+  "emoji": "🌹",
+  "category": "other",
+  "unit": "ml",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "aliases": []
+ },
+ {
+  "name": "tamarind chutney",
+  "label": "Imli Chutney",
+  "devanagari": "इमली की चटनी",
+  "emoji": "🫙",
+  "category": "other",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 30,
+  "aliases": [
+   "imli chutney"
+  ]
+ },
+ {
+  "name": "green chutney",
+  "label": "Hari Chutney",
+  "devanagari": "हरी चटनी",
+  "emoji": "🫙",
+  "category": "other",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 4,
+  "aliases": [
+   "hari chutney"
+  ]
+ },
+ {
+  "name": "namkeen sev",
+  "label": "Sev",
+  "devanagari": "सेव",
+  "emoji": "🥨",
+  "category": "other",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 60,
+  "aliases": [
+   "sev",
+   "farsan"
+  ]
+ },
+ {
+  "name": "salt",
+  "label": "Namak",
+  "devanagari": "नमक",
+  "emoji": "🧂",
+  "category": "spices",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": [
+   "namak"
+  ]
+ },
+ {
+  "name": "rock salt",
+  "label": "Sendha Namak",
+  "devanagari": "सेंधा नमक",
+  "emoji": "🧂",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": [
+   "sendha namak"
+  ]
+ },
+ {
+  "name": "black salt",
+  "label": "Kala Namak",
+  "devanagari": "काला नमक",
+  "emoji": "🧂",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": [
+   "kala namak"
+  ]
+ },
+ {
+  "name": "oil",
+  "label": "Tel",
+  "devanagari": "तेल",
+  "emoji": "🫗",
+  "category": "spices",
+  "unit": "L",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "staple": true,
+  "aliases": [
+   "tel",
+   "refined oil"
+  ]
+ },
+ {
+  "name": "mustard oil",
+  "label": "Sarson ka Tel",
+  "devanagari": "सरसों का तेल",
+  "emoji": "🫗",
+  "category": "spices",
+  "unit": "L",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "staple": true,
+  "aliases": [
+   "sarson ka tel"
+  ]
+ },
+ {
+  "name": "olive oil",
+  "label": "Olive Oil",
+  "devanagari": "ऑलिव ऑयल",
+  "emoji": "🫒",
+  "category": "spices",
+  "unit": "ml",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "coconut oil",
+  "label": "Nariyal Tel",
+  "devanagari": "नारियल तेल",
+  "emoji": "🥥",
+  "category": "spices",
+  "unit": "ml",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "nariyal tel"
+  ]
+ },
+ {
+  "name": "ghee",
+  "label": "Ghee",
+  "devanagari": "घी",
+  "emoji": "🧈",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 180,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "water",
+  "label": "Paani",
+  "devanagari": "पानी",
+  "emoji": "💧",
+  "category": "spices",
+  "unit": "L",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 3650,
+  "staple": true,
+  "aliases": [
+   "paani",
+   "garam paani",
+   "thanda paani"
+  ]
+ },
+ {
+  "name": "ice",
+  "label": "Barf",
+  "devanagari": "बर्फ़",
+  "emoji": "🧊",
+  "category": "spices",
+  "unit": "pcs",
+  "quantity": 10,
+  "storage": "freezer",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "barf"
+  ]
+ },
+ {
+  "name": "sugar",
+  "label": "Chini",
+  "devanagari": "चीनी",
+  "emoji": "🍬",
+  "category": "spices",
+  "unit": "kg",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": [
+   "chini",
+   "chini powder",
+   "shakkar"
+  ]
+ },
+ {
+  "name": "turmeric",
+  "label": "Haldi",
+  "devanagari": "हल्दी",
+  "emoji": "🟡",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "haldi"
+  ]
+ },
+ {
+  "name": "cumin",
+  "label": "Jeera",
+  "devanagari": "जीरा",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "jeera",
+   "jeera powder",
+   "bhuna jeera"
+  ]
+ },
+ {
+  "name": "mustard seeds",
+  "label": "Rai",
+  "devanagari": "राई",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "rai"
+  ]
+ },
+ {
+  "name": "red chilli powder",
+  "label": "Lal Mirch",
+  "devanagari": "लाल मिर्च",
+  "emoji": "🌶️",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "lal mirch",
+   "kashmiri mirch"
+  ]
+ },
+ {
+  "name": "dry red chilli",
+  "label": "Sukhi Lal Mirch",
+  "devanagari": "सूखी लाल मिर्च",
+  "emoji": "🌶️",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "sukhi lal mirch"
+  ]
+ },
+ {
+  "name": "coriander powder",
+  "label": "Dhaniya Powder",
+  "devanagari": "धनिया पाउडर",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "dhaniya powder"
+  ]
+ },
+ {
+  "name": "garam masala",
+  "label": "Garam Masala",
+  "devanagari": "गरम मसाला",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "carom seeds",
+  "label": "Ajwain",
+  "devanagari": "अजवाइन",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "ajwain"
+  ]
+ },
+ {
+  "name": "asafoetida",
+  "label": "Hing",
+  "devanagari": "हींग",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": [
+   "hing"
+  ]
+ },
+ {
+  "name": "black pepper",
+  "label": "Kali Mirch",
+  "devanagari": "काली मिर्च",
+  "emoji": "⚫",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "kali mirch"
+  ]
+ },
+ {
+  "name": "curry leaves",
+  "label": "Curry Patta",
+  "devanagari": "करी पत्ता",
+  "emoji": "🌿",
+  "category": "spices",
+  "unit": "bunch",
+  "quantity": 1,
+  "storage": "fridge",
+  "shelfDays": 7,
+  "staple": true,
+  "aliases": [
+   "curry patta"
+  ]
+ },
+ {
+  "name": "bay leaf",
+  "label": "Tej Patta",
+  "devanagari": "तेज पत्ता",
+  "emoji": "🍃",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 20,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "tej patta"
+  ]
+ },
+ {
+  "name": "cinnamon",
+  "label": "Dalchini",
+  "devanagari": "दालचीनी",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "dalchini",
+   "dalchini powder"
+  ]
+ },
+ {
+  "name": "cloves",
+  "label": "Laung",
+  "devanagari": "लौंग",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "laung"
+  ]
+ },
+ {
+  "name": "cardamom",
+  "label": "Elaichi",
+  "devanagari": "इलायची",
+  "emoji": "🟢",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "elaichi",
+   "elaichi powder"
+  ]
+ },
+ {
+  "name": "fennel seeds",
+  "label": "Saunf",
+  "devanagari": "सौंफ़",
+  "emoji": "🟢",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "saunf",
+   "saunf powder"
+  ]
+ },
+ {
+  "name": "fenugreek seeds",
+  "label": "Methi Dana",
+  "devanagari": "मेथी दाना",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "methi dana"
+  ]
+ },
+ {
+  "name": "kasuri methi",
+  "label": "Kasuri Methi",
+  "devanagari": "कसूरी मेथी",
+  "emoji": "🍃",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "dry mango powder",
+  "label": "Amchur",
+  "devanagari": "अमचूर",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "amchur"
+  ]
+ },
+ {
+  "name": "chaat masala",
+  "label": "Chaat Masala",
+  "devanagari": "चाट मसाला",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "nigella seeds",
+  "label": "Kalonji",
+  "devanagari": "कलौंजी",
+  "emoji": "⚫",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "kalonji"
+  ]
+ },
+ {
+  "name": "nutmeg",
+  "label": "Jaiphal",
+  "devanagari": "जायफल",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 20,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": [
+   "jaiphal"
+  ]
+ },
+ {
+  "name": "saffron",
+  "label": "Kesar",
+  "devanagari": "केसर",
+  "emoji": "🟠",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": [
+   "kesar"
+  ]
+ },
+ {
+  "name": "dry ginger powder",
+  "label": "Sonth",
+  "devanagari": "सोंठ",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "sonth powder"
+  ]
+ },
+ {
+  "name": "ginger garlic paste",
+  "label": "Adrak Lehsun Paste",
+  "devanagari": "अदरक लहसुन पेस्ट",
+  "emoji": "🫙",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 30,
+  "staple": true,
+  "aliases": [
+   "adrak lehsun paste"
+  ]
+ },
+ {
+  "name": "baking soda",
+  "label": "Baking Soda",
+  "devanagari": "बेकिंग सोडा",
+  "emoji": "⚪",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "baking powder",
+  "label": "Baking Powder",
+  "devanagari": "बेकिंग पाउडर",
+  "emoji": "⚪",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 100,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "eno",
+  "label": "Eno",
+  "devanagari": "ईनो",
+  "emoji": "⚪",
+  "category": "spices",
+  "unit": "packet",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": [
+   "fruit salt"
+  ]
+ },
+ {
+  "name": "yeast",
+  "label": "Khameer",
+  "devanagari": "ख़मीर",
+  "emoji": "⚪",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "fridge",
+  "shelfDays": 120,
+  "staple": true,
+  "aliases": [
+   "khameer"
+  ]
+ },
+ {
+  "name": "cornflour",
+  "label": "Cornflour",
+  "devanagari": "कॉर्नफ़्लोर",
+  "emoji": "⚪",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "papad khar",
+  "label": "Papad Khar",
+  "devanagari": "पापड़ खार",
+  "emoji": "⚪",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "oregano",
+  "label": "Oregano",
+  "devanagari": "ओरेगैनो",
+  "emoji": "🌿",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 20,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "chilli flakes",
+  "label": "Chilli Flakes",
+  "devanagari": "चिली फ़्लेक्स",
+  "emoji": "🌶️",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "paprika",
+  "label": "Paprika",
+  "devanagari": "पैपरिका",
+  "emoji": "🌶️",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 50,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "vanilla essence",
+  "label": "Vanilla Essence",
+  "devanagari": "वनीला एसेंस",
+  "emoji": "🫙",
+  "category": "spices",
+  "unit": "ml",
+  "quantity": 30,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "soy sauce",
+  "label": "Soya Sauce",
+  "devanagari": "सोया सॉस",
+  "emoji": "🫙",
+  "category": "spices",
+  "unit": "ml",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "soya sauce"
+  ]
+ },
+ {
+  "name": "tomato ketchup",
+  "label": "Tomato Sauce",
+  "devanagari": "टमाटर सॉस",
+  "emoji": "🫙",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 500,
+  "storage": "fridge",
+  "shelfDays": 180,
+  "staple": true,
+  "aliases": [
+   "tomato sauce",
+   "ketchup"
+  ]
+ },
+ {
+  "name": "chilli sauce",
+  "label": "Chilli Sauce",
+  "devanagari": "चिली सॉस",
+  "emoji": "🫙",
+  "category": "spices",
+  "unit": "ml",
+  "quantity": 200,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "schezwan sauce",
+  "label": "Schezwan Sauce",
+  "devanagari": "शेज़वान सॉस",
+  "emoji": "🫙",
+  "category": "spices",
+  "unit": "g",
+  "quantity": 200,
+  "storage": "fridge",
+  "shelfDays": 90,
+  "staple": true,
+  "aliases": []
+ },
+ {
+  "name": "vinegar",
+  "label": "Sirka",
+  "devanagari": "सिरका",
+  "emoji": "🫙",
+  "category": "spices",
+  "unit": "ml",
+  "quantity": 500,
+  "storage": "pantry",
+  "shelfDays": 730,
+  "staple": true,
+  "aliases": [
+   "sirka"
+  ]
+ },
+ {
+  "name": "masala mix",
+  "label": "Masala Mix",
+  "devanagari": "मसाला मिक्स",
+  "emoji": "🟤",
+  "category": "spices",
+  "unit": "packet",
+  "quantity": 1,
+  "storage": "pantry",
+  "shelfDays": 365,
+  "staple": true,
+  "aliases": [
+   "biryani masala",
+   "bisi bele bath masala",
+   "chaap masala",
+   "chole masala",
+   "misal masala",
+   "pav bhaji masala",
+   "sambar masala",
+   "sambar powder",
+   "tikka masala"
+  ]
+ }
+]
