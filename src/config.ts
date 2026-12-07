@@ -17,6 +17,8 @@ const schema = z.object({
   DETECTION_PROVIDER: z.enum(['mock', 'gemini']).default('mock'),
   GEMINI_API_KEY: z.string().default(''),
   GEMINI_MODEL: z.string().default('gemini-3.5-flash-lite'),
+  // Tried once when GEMINI_MODEL stays busy (503/429) after retries. Empty turns it off.
+  GEMINI_FALLBACK_MODEL: z.string().default('gemini-3.5-flash'),
   DETECT_LIMIT_PER_HOUR: z.coerce.number().int().positive().default(30),
   AI_RECIPE_LIMIT_PER_HOUR: z.coerce.number().int().positive().default(10),
 });

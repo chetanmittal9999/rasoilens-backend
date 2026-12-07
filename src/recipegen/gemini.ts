@@ -1,5 +1,6 @@
 import { z } from 'zod';
 
+import { callGemini } from '../geminiCall.js';
 import { DietType } from '../schemas.js';
 import { BASIC_MASALE, GenerationFailed, type GenerateInput, type RecipeGenerator } from './types.js';
 
@@ -91,24 +92,11 @@ export class GeminiRecipeGenerator implements RecipeGenerator {
   ) {}
 
   async generate(input: GenerateInput): Promise<unknown[]> {
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(this.model)}:generateContent`;
     const body = JSON.stringify({
       contents: [{ role: 'user', parts: [{ text: buildPrompt(input) }] }],
       generationConfig: { responseMimeType: 'application/json', responseSchema: RESPONSE_SCHEMA, temperature: 0.8 },
     });
-    const call = () =>
-      fetch(url, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': this.apiKey },
-        signal: AbortSignal.timeout(40_000),
-        body,
-      });
-    let res = await call();
-    // Gemini answers 503 / 429 at busy times; one retry after a short wait usually gets through.
-    if (res.status === 503 || res.status === 429) {
-      await new Promise((r) => setTimeout(r, 1500));
-      res = await call();
-    }
+    const res = await callGemini(this.apiKey, this.model, body, 40_000);
     if (!res.ok) {
       const body = await res.text().catch(() => '');
       throw new Error(`Gemini ${res.status}: ${body.slice(0, 300)}`);
