@@ -24,6 +24,11 @@ export function createApp() {
   app.use(cors({ origin: origins, maxAge: 600 }));
   app.use(express.json({ limit: '1mb' }));
 
+  // For uptime pingers: keeps the server awake without touching the database.
+  app.get('/api/ping', (_req, res) => {
+    res.json({ ok: true });
+  });
+
   app.get('/api/health', async (_req, res) => {
     await pool.query('SELECT 1');
     res.json({ ok: true, detection: config.DETECTION_PROVIDER });
