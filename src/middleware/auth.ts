@@ -2,6 +2,7 @@ import type { RequestHandler } from 'express';
 import jwt, { type SignOptions } from 'jsonwebtoken';
 
 import { config } from '../config.js';
+import { pool } from '../db/pool.js';
 import { HttpError } from './errors.js';
 
 declare global {
@@ -21,8 +22,11 @@ export function signToken(userId: string): string {
   });
 }
 
-/** Rejects the request with 401 unless it carries a valid "Authorization: Bearer <token>". */
-export const requireAuth: RequestHandler = (req, _res, next) => {
+/**
+ * Rejects the request with 401 unless it carries a valid "Authorization: Bearer <token>"
+ * for a user that still exists (a token can outlive its account, or come from another database).
+ */
+export const requireAuth: RequestHandler = async (req, _res, next) => {
   const header = req.headers.authorization ?? '';
   const [scheme, token] = header.split(' ');
   if (scheme !== 'Bearer' || !token) throw new HttpError(401, 'unauthorized', 'Login required');
@@ -33,6 +37,8 @@ export const requireAuth: RequestHandler = (req, _res, next) => {
   } catch {
     throw new HttpError(401, 'unauthorized', 'Session expired, please log in again');
   }
+  const found = await pool.query('SELECT 1 FROM users WHERE id::text = $1', [req.userId]);
+  if (!found.rowCount) throw new HttpError(401, 'unauthorized', 'Session expired, please log in again');
   next();
 };
 
