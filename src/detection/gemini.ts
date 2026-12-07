@@ -66,15 +66,24 @@ export class GeminiDetector implements Detector {
 
   async detect(image: Buffer, mimeType: string): Promise<DetectedItem[]> {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(this.model)}:generateContent`;
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': this.apiKey },
-      signal: AbortSignal.timeout(45_000),
-      body: JSON.stringify({
-        contents: [{ role: 'user', parts: [{ text: PROMPT }, { inlineData: { mimeType, data: image.toString('base64') } }] }],
-        generationConfig: { responseMimeType: 'application/json', responseSchema: RESPONSE_SCHEMA, temperature: 0.2 },
-      }),
+    const body = JSON.stringify({
+      contents: [{ role: 'user', parts: [{ text: PROMPT }, { inlineData: { mimeType, data: image.toString('base64') } }] }],
+      generationConfig: { responseMimeType: 'application/json', responseSchema: RESPONSE_SCHEMA, temperature: 0.2 },
     });
+    const call = () =>
+      fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': this.apiKey },
+        signal: AbortSignal.timeout(45_000),
+        body,
+      });
+    let res = await call();
+    // Gemini answers 503 / 429 at busy times (brief demand spikes); retry twice with a growing wait.
+    for (const wait of [1500, 3000]) {
+      if (res.status !== 503 && res.status !== 429) break;
+      await new Promise((r) => setTimeout(r, wait));
+      res = await call();
+    }
     if (!res.ok) {
       const body = await res.text().catch(() => '');
       throw new Error(`Gemini ${res.status}: ${body.slice(0, 300)}`);
