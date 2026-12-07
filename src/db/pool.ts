@@ -5,7 +5,11 @@ import { config } from '../config.js';
 // NUMERIC comes back as a string by default; quantities are small, so a JS number is safe.
 pg.types.setTypeParser(pg.types.builtins.NUMERIC, (v) => Number(v));
 
-export const pool = new pg.Pool({ connectionString: config.DATABASE_URL, max: 10 });
+// The app uses the pooled URL. Schema changes (migrate/seed scripts set DB_DIRECT=1) go
+// through Neon's direct connection, as Neon recommends.
+const connectionString = config.DB_DIRECT && config.DATABASE_URL_UNPOOLED ? config.DATABASE_URL_UNPOOLED : config.DATABASE_URL;
+
+export const pool = new pg.Pool({ connectionString, max: 10 });
 
 export type Db = pg.Pool | pg.PoolClient;
 
